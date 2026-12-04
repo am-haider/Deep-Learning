@@ -4,7 +4,7 @@ A complete, structured, beginner-friendly Deep Learning course — from the very
 
 Every concept is explained in simple English, with the maths explained symbol by symbol, a step-by-step numerical example you can follow by hand, a diagram, and — where the topic needs a practical implementation — code written from scratch in Python and NumPy, and the same idea implemented in TensorFlow/Keras.
 
-> **Status:** Module 01, Concept 01 ("What is Deep Learning?") is complete. The remaining modules are planned and will be added one concept at a time.
+> **Status:** Module 01, Concept 01 ("What is Deep Learning?") is complete. New modules will be added step by step, one at a time, as work reaches them.
 
 ---
 
@@ -29,7 +29,7 @@ Helpful but **not required**: NumPy, linear algebra, statistics, Git. Each is in
 
 ## How to use this course
 
-1. **Go in order.** The modules build on each other — Module 01 first, then 02, and so on.
+1. **Go in order.** Start with Module 01. New modules will be added step by step, one at a time, as work reaches them.
 2. **Read one concept at a time.** Each concept follows the same structure (see below), so you always know where to find the definition, the maths, the code, and the exercises.
 3. **Run the code, where a concept has it.** Concepts that need a practical implementation have runnable code in their `code/` folder. Type it out or run it, change the numbers, and see what happens.
 4. **Do the exercises.** Each concept ends with practice exercises. Hints and full solutions live in `exercises/solutions.md` — try first, then check.
@@ -59,20 +59,10 @@ Each concept folder contains:
 | # | Module | Status | Concepts |
 |---|---|---|---|
 | 01 | [Introduction to Deep Learning](Module-01-Introduction-to-Deep-Learning/) | 🟢 In progress | What is Deep Learning? ✅ · History of Deep Learning · AI vs ML vs DL · Applications of Deep Learning · How to Learn Deep Learning |
-| 02 | [Mathematical Foundations](Module-02-Mathematical-Foundations/) | ⏳ Planned | Linear Algebra · Calculus · Probability & Statistics · Information Theory |
-| 03 | [Artificial Neural Networks](Module-03-Artificial-Neural-Networks/) | ⏳ Planned | The Perceptron · Forward Propagation · Backpropagation · Multilayer Perceptrons · Training a Network |
-| 04 | [Activation Functions](Module-04-Activation-Functions/) | ⏳ Planned | Sigmoid · Tanh · ReLU & Variants · Softmax · Choosing an Activation Function |
-| 05 | [Loss Functions](Module-05-Loss-Functions/) | ⏳ Planned | Mean Squared Error · Cross-Entropy · Huber Loss · Choosing a Loss Function |
-| 06 | [Gradient Descent and Optimizers](Module-06-Gradient-Descent-and-Optimizers/) | ⏳ Planned | Gradient Descent · SGD · Momentum · Adam · Learning Rate Scheduling |
-| 07 | [Neural Network Training Challenges](Module-07-Neural-Network-Training-Challenges/) | ⏳ Planned | Vanishing & Exploding Gradients · Overfitting & Underfitting · Weight Initialization · Batch Normalization |
-| 08 | [Regularization Techniques](Module-08-Regularization-Techniques/) | ⏳ Planned | L1 & L2 Regularization · Dropout · Early Stopping · Data Augmentation |
-| 09 | [Convolutional Neural Networks](Module-09-Convolutional-Neural-Networks/) | ⏳ Planned | Convolutions · Pooling · Classic CNN Architectures · Image Classification Project |
-| 10 | [RNN, LSTM and GRU](Module-10-RNN-LSTM-and-GRU/) | ⏳ Planned | Recurrent Networks · LSTM · GRU · Sequence Modelling Project |
-| 11 | [Attention and Transformers](Module-11-Attention-and-Transformers/) | ⏳ Planned | Attention Mechanism · Self-Attention · The Transformer · BERT & GPT Concepts |
-| 12 | [TensorFlow and Keras](Module-12-TensorFlow-and-Keras/) | ⏳ Planned | Framework Comparison · Building Models · Training Loops · Saving & Loading Models |
-| 13 | [Real-World Deep Learning Projects](Module-13-Real-World-Deep-Learning-Projects/) | ⏳ Planned | Image Classifier · Sentiment Analysis · Chatbot · Object Detection · Deployment Basics |
 
-See [ROADMAP.md](ROADMAP.md) for the detailed learning roadmap, and [PROGRESS.md](PROGRESS.md) for the full progress checklist.
+The full course will also cover maths, neural networks, activation and loss functions, optimizers, regularization, CNNs, RNNs, transformers, TensorFlow/Keras, and real-world projects — those modules will be added step by step, one at a time, as work reaches them.
+
+See [ROADMAP.md](ROADMAP.md) for the detailed learning roadmap, and [PROGRESS.md](PROGRESS.md) for the progress checklist.
 
 ## Folder structure
 
@@ -84,19 +74,7 @@ Deep-Learning-From-Zero-to-Advanced/
 ├── CONTRIBUTING.md
 ├── LICENSE
 ├── requirements.txt
-├── Module-01-Introduction-to-Deep-Learning/
-├── Module-02-Mathematical-Foundations/
-├── Module-03-Artificial-Neural-Networks/
-├── Module-04-Activation-Functions/
-├── Module-05-Loss-Functions/
-├── Module-06-Gradient-Descent-and-Optimizers/
-├── Module-07-Neural-Network-Training-Challenges/
-├── Module-08-Regularization-Techniques/
-├── Module-09-Convolutional-Neural-Networks/
-├── Module-10-RNN-LSTM-and-GRU/
-├── Module-11-Attention-and-Transformers/
-├── Module-12-TensorFlow-and-Keras/
-└── Module-13-Real-World-Deep-Learning-Projects/
+└── Module-01-Introduction-to-Deep-Learning/
 ```
 
 ## How to run the code
@@ -117,7 +95,7 @@ pip install -r requirements.txt
 python Module-01-Introduction-to-Deep-Learning/01-what-is-deep-learning/code/01_from_scratch_numpy.py
 ```
 
-> **Note:** The from-scratch NumPy examples only need NumPy and Matplotlib. The TensorFlow/Keras files check whether the framework is installed and print a clear message if it is not — you can skip installing it until you reach the frameworks module.
+> **Note:** The from-scratch NumPy examples only need NumPy and Matplotlib. The TensorFlow/Keras files check whether the framework is installed and print a clear message if it is not — you can skip installing it until you need it later in the course.
 
 ## Learning progress
 
