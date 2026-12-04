@@ -1,0 +1,10 @@
+# Core dependencies for "Deep Learning From Zero to Advanced".
+# Install with: pip install -r requirements.txt
+# The from-scratch NumPy examples only need numpy and matplotlib.
+# TensorFlow is needed for the framework examples.
+
+numpy>=1.24
+matplotlib>=3.7
+scikit-learn>=1.3
+tensorflow>=2.15
+jupyter>=1.0
