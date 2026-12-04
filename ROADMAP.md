@@ -2,6 +2,8 @@
 
 A step-by-step path through Deep Learning, from zero to advanced. Work through the modules in order — each one assumes only what the earlier modules taught.
 
+> Module folders are added to the repo step by step, one at a time, as work reaches them. Only Module 01 exists in the repo right now — the rest of this roadmap is the plan for what comes next.
+
 **How to read this roadmap:** each module lists its concepts, its prerequisites, and what you will be able to do when you finish it. Estimated effort is a rough guide for a learner studying a few hours a week.
 
 ---
