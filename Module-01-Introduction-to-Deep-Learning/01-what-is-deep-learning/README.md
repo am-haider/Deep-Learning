@@ -137,7 +137,7 @@ $$\hat{y} = \sigma(z) = \frac{1}{1 + e^{-z}}$$
 | $e$ | Euler's number, about 2.718 — a maths constant |
 | $z$ | The weighted sum from the formula above |
 
-Why squash the result into 0 to 1? Because then it reads like a probability. 0.9 means "very likely yes." 0.1 means "very likely no." There are other activation functions too — sigmoid, ReLU, tanh, and softmax each get a full concept of their own in Module 04.
+Why squash the result into 0 to 1? Because then it reads like a probability. 0.9 means "very likely yes." 0.1 means "very likely no." There are other activation functions too — sigmoid, ReLU, tanh, and softmax each get a full concept of their own later in the course.
 
 ### 4.3 Measuring the error (loss)
 
@@ -311,7 +311,7 @@ Here's what each line is doing:
 
 ### Part B — training, in brief
 
-Part B uses the same neuron, but on four examples — `[hours studied, hours slept]`, labelled 1 for passed and 0 for failed — and trains it for 1000 epochs with a learning rate of 0.5. Each epoch it does a forward pass on all four examples, works out the loss, figures out how each weight should change (the gradient, using the chain rule), and takes a small step downhill. The full derivation of the gradient is in Module 03 — you don't need it yet. What matters is the result: the loss falls, and the neuron learns that studying matters most.
+Part B uses the same neuron, but on four examples — `[hours studied, hours slept]`, labelled 1 for passed and 0 for failed — and trains it for 1000 epochs with a learning rate of 0.5. Each epoch it does a forward pass on all four examples, works out the loss, figures out how each weight should change (the gradient, using the chain rule), and takes a small step downhill. The full derivation of the gradient comes later in the course — you don't need it yet. What matters is the result: the loss falls, and the neuron learns that studying matters most.
 
 ### Expected output
 
@@ -391,7 +391,7 @@ Here's what each line is doing:
 | `model.layers[0].set_weights([...])` | Sets the weights and bias by hand, to the exact values from the hand calculation — so the answer has to match. Keras stores weights as a matrix of shape (inputs, neurons), here (2, 1) |
 | `model(x).numpy()` | Runs the forward pass on the input and gives back the prediction as a NumPy array |
 
-In Part B, the script builds a fresh neuron, then calls `model.compile(optimizer="sgd", loss="mean_squared_error", metrics=["accuracy"])` to tell Keras how to train — plain gradient descent (see Module 06) with the same squared-error loss — and `model.fit(X_train, y_train, epochs=200, verbose=0)` to run the training loop.
+In Part B, the script builds a fresh neuron, then calls `model.compile(optimizer="sgd", loss="mean_squared_error", metrics=["accuracy"])` to tell Keras how to train — plain gradient descent (more on that later in the course) with the same squared-error loss — and `model.fit(X_train, y_train, epochs=200, verbose=0)` to run the training loop.
 
 ### Expected output
 
