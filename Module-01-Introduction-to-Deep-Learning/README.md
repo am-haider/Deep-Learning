@@ -33,4 +33,4 @@ After finishing this module, you will be able to:
 
 ## Next module
 
-[Module 02 — Mathematical Foundations](../Module-02-Mathematical-Foundations/) — the vectors, matrices, and calculus you need to read every formula in this course.
+The next module will be added here step by step, once this module is done.
